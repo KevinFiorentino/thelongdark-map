@@ -1,0 +1,162 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    scroll-behavior: smooth;
+}
+
+html,
+body {
+    font-family: Poppins;
+    max-width: 100vw;
+    min-height: 100vh;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+    scrollbar-width: thin !important;
+    scrollbar-color: $primary #e8e8e8;
+}
+
+ul {
+    list-style: none;
+}
+
+button {
+    font-family: inherit;
+    border: none;
+    background: none;
+    outline: none;
+    cursor: pointer;
+}
+
+a {
+    color: $primary;
+    font-family: inherit;
+    text-decoration: none;
+    &:hover {
+        text-decoration: underline;
+    }
+}
+
+p {
+    color: $black;
+}
+
+.h-100 {
+    height: 100%;
+}
+
+.w-100 {
+    width: 100%;
+}
+
+// DISPLAY CLASSES
+
+.d-none {
+    display: none !important;
+}
+
+.d-inline {
+    display: inline !important;
+}
+
+.d-block {
+    display: block !important;
+}
+
+.d-flex {
+    display: flex !important;
+}
+
+.f-column {
+    flex-direction: column !important;
+}
+
+.f-wrap {
+    flex-wrap: wrap !important;
+}
+
+.j-c-start {
+    justify-content: flex-start !important;
+}
+
+.j-c-end {
+    justify-content: flex-end !important;
+}
+
+.j-c-center {
+    justify-content: center !important;
+}
+
+.j-c-between {
+    justify-content: space-between !important;
+}
+
+.j-c-around {
+    justify-content: space-around !important;
+}
+
+.j-c-evenly {
+    justify-content: space-evenly !important;
+}
+
+.a-i-start {
+    align-items: flex-start !important;
+}
+
+.a-i-end {
+    align-items: flex-end !important;
+}
+
+.a-i-center {
+    align-items: center !important;
+}
+
+.a-i-baseline {
+    align-items: baseline !important;
+}
+
+.a-i-stretch {
+    align-items: stretch !important;
+}
+
+.a-c-start {
+    align-content: flex-start !important;
+}
+
+.a-c-end {
+    align-content: flex-end !important;
+}
+
+.a-c-center {
+    align-content: center !important;
+}
+
+.a-c-between {
+    align-content: space-between !important;
+}
+
+.a-c-around {
+    align-content: space-around !important;
+}
+
+.a-c-stretch {
+    align-content: stretch !important;
+}
+
+// GAP
+
+.gap-5 {
+    gap: 5px;
+}
+
+.gap-10 {
+    gap: 10px;
+}
+
+.gap-15 {
+    gap: 15px;
+}
+
+.gap-20 {
+    gap: 20px;
+}
